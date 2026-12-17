@@ -4,7 +4,7 @@
 
 [A prototípus](#a-prototípus) · [Működés](#hogyan-működik) · [A fejlesztőről](#a-fejlesztőről)
 
-![A NovaCore látványterve esti Duna-parttal, a táska, a jármű és a munka paneljével](docs/images/novacore-concept.png)
+![A NovaCore látványterve esti Duna-parttal, a táska, a jármű és a munka paneljével](novacore-concept.png)
 
 *AI-val készített látványterv a tervezett játékbeli felületről. A jelenlegi, böngészőben futó prototípus képernyőképei lent láthatók.*
 
@@ -22,7 +22,7 @@ Az alábbi két kép egyetlen adásvétel két oldalát mutatja. Anna 1200 kredi
 
 | Anna ajánlata az asztali nézetben | Béla képernyője mobilméretben |
 | --- | --- |
-| ![Az eladó visszavonhatja a NOVA-1 ajánlatát](docs/images/elado.png) | ![A vevő ellenőrizheti az árat és a rakományt](docs/images/vevo.png) |
+| ![Az eladó visszavonhatja a NOVA-1 ajánlatát](elado.png) | ![A vevő ellenőrizheti az árat és a rakományt](vevo.png) |
 
 *A 0.21-es prototípus tényleges képernyőképei. A két nézet ugyanazt az ajánlatot mutatja.*
 
